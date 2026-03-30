@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "332142957852",
+    "project_id": "urbanx-43343",
+    "storage_bucket": "urbanx-43343.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:332142957852:android:b77077915a1cafbf5296d9",
+        "android_client_info": {
+          "package_name": "com.urbanx.clothesstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBw7ji2W0Izw7nuFv8cD6wBOjV9kyLuPQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
